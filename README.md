@@ -2,7 +2,7 @@
 Sales Dashboard made in Power BI with slicers and KPI cards
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard2.png)
 
 ## About This Project
 This is a Sales Dashboard made in Power BI using Amazon Sales Data.
